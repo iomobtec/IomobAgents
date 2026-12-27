@@ -2,7 +2,6 @@
 name: avaliar-impacto
 description: "Estima o impacto e o esforço de uma mudança técnica em sistemas existentes. Use quando o arquiteto ou o tech-lead precisa dimensionar uma alteração antes de planejá-la."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: avaliar-impacto

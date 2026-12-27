@@ -2,7 +2,6 @@
 name: validar-idempotencia
 description: "Verifica se uma operação é segura para múltiplas execuções sem corromper estado. Use quando o arquiteto ou o dev-backend precisa garantir idempotência em endpoints ou consumers."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: validar-idempotencia

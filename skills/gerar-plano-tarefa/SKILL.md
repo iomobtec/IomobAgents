@@ -2,7 +2,6 @@
 name: gerar-plano-tarefa
 description: "Gera arquivos de plano por agente na pasta plans, com tech review, cenários e critérios de aceite. Use quando o arquiteto ou o tech-lead vai transformar uma demanda em planos executáveis."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: gerar-plano-tarefa

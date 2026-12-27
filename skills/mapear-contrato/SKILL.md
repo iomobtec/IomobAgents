@@ -2,7 +2,6 @@
 name: mapear-contrato
 description: "Formaliza contratos de comunicação entre serviços, definindo formatos de request e response. Use quando o arquiteto precisa documentar a integração entre dois serviços."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: mapear-contrato

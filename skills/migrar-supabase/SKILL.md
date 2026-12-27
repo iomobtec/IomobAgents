@@ -2,7 +2,6 @@
 name: migrar-supabase
 description: "Conduz a migração completa de Lovable e Supabase para NestJS e Prisma — schema, auth, Guards, services e plano de dados. Use quando o arquiteto ou o dev-backend vai executar a migração."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: migrar-supabase

@@ -2,7 +2,6 @@
 name: revisar-seguranca-backend
 description: "Checklist shift-left de segurança para NestJS — injeção, JWT, DTOs de response, anti-IDOR, helmet e rate limit — como parte do DoD do dev. Use quando o dev-backend, o dev-bff ou o dev-security valida segurança antes do merge."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: revisar-seguranca-backend

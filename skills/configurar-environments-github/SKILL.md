@@ -2,7 +2,6 @@
 name: configurar-environments-github
 description: "Configura environments do GitHub, secrets e workflows de aprovação. Use quando o dev-devops vai preparar os ambientes de deploy de um repositório."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: configurar-environments-github

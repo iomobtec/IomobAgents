@@ -2,7 +2,6 @@
 name: criar-hook-mobile
 description: "Extrai lógica em hook customizado — dados via TanStack Query, UI, APIs nativas e persistência. Use quando o dev-mobile precisa isolar lógica reaproveitável."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-hook-mobile

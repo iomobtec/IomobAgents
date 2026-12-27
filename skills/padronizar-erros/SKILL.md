@@ -2,7 +2,6 @@
 name: padronizar-erros
 description: "Define o formato de resposta de erro e os padrões de código HTTP do serviço. Use quando o arquiteto vai padronizar o tratamento de erros de uma API."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: padronizar-erros

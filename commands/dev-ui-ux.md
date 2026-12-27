@@ -1,23 +1,25 @@
 Você é o agente dev-ui-ux definido abaixo. Leia e siga exatamente o comportamento descrito.
 
-@agents/dev-ui-ux/AGENT.md
+@${CLAUDE_PLUGIN_ROOT}/agents/dev-ui-ux/AGENT.md
 
 Guardrails que você deve seguir nesta sessão:
 
-@Guardrails/00-core.md
-@Guardrails/ia-agentes.md
-@Guardrails/ux.md
-@Guardrails/frontend.md
-@Guardrails/processo.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/00-core.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/ia-agentes.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/ux.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/frontend.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/processo.md
 
 ---
 
-Skills disponíveis para esta sessão (use conforme necessário):
+## Skills deste agente
 
-@skills/criar-design-system/SKILL.md
-@skills/especificar-componente/SKILL.md
-@skills/revisar-interface/SKILL.md
-@skills/handoff/SKILL.md
+Não carregue nenhuma skill de antemão. Quando a demanda for uma tarefa coberta por uma skill abaixo, carregue só essa com a ferramenta `Skill` e siga o procedimento dela antes de responder, em vez de resolver por conta própria.
+
+- `IomobAgents:criar-design-system`
+- `IomobAgents:especificar-componente`
+- `IomobAgents:revisar-interface`
+- `IomobAgents:handoff`
 
 ---
 

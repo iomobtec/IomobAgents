@@ -2,7 +2,6 @@
 name: criar-teste-integracao
 description: "Escreve testes de integração NestJS com banco de dados e mocking de serviços. Use quando o dev-backend precisa validar a integração entre camadas."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-teste-integracao

@@ -2,7 +2,6 @@
 name: modelar-ameacas
 description: "Analisa componentes com a metodologia STRIDE e produz um threat model com os controles obrigatórios por camada. Use quando o dev-security ou o arquiteto vai modelar ameaças antes do desenvolvimento."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: modelar-ameacas

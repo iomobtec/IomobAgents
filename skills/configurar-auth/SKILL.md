@@ -2,7 +2,6 @@
 name: configurar-auth
 description: "Configura autenticação JWT com guards do Passport e validação de token. Use quando um serviço precisa proteger rotas com autenticação."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: configurar-auth

@@ -2,7 +2,6 @@
 name: criar-teste-e2e
 description: "Escreve testes end-to-end com Playwright para fluxos completos do usuário. Use quando o dev-qa vai automatizar um fluxo de ponta a ponta."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-teste-e2e

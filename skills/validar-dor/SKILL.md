@@ -2,7 +2,6 @@
 name: validar-dor
 description: "Valida o Definition of Ready contra checklist e guardrails antes do desenvolvimento. Use quando o tech-lead vai aprovar o início de uma história."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: validar-dor

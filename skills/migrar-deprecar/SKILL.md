@@ -2,7 +2,6 @@
 name: migrar-deprecar
 description: "Conduz deprecação estruturada com padrões Strangler, Adapter e Feature Flag, Churn Rule e resolução de código zumbi. Use quando o arquiteto ou o tech-lead vai remover ou substituir código legado."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: migrar-deprecar

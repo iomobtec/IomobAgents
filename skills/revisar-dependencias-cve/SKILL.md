@@ -2,7 +2,6 @@
 name: revisar-dependencias-cve
 description: "Verifica CVEs em package.json, lockfile e Dockerfiles e inspeciona scripts postinstall de novas dependências. Use quando o dev-security ou o dev-devops vai avaliar o risco de dependências."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: revisar-dependencias-cve

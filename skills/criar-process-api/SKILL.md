@@ -2,7 +2,6 @@
 name: criar-process-api
 description: "Inicializa uma Process API em NestJS com orquestração e publicação de eventos. Use quando o dev-backend vai criar um serviço de orquestração de processos."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-process-api

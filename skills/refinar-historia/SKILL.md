@@ -2,7 +2,6 @@
 name: refinar-historia
 description: "Refina histórias de usuário até o Definition of Ready, com critérios de aceite claros. Use quando o tech-lead vai preparar uma história para o desenvolvimento."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: refinar-historia

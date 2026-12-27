@@ -2,7 +2,6 @@
 name: planejar-regressao
 description: "Define a estratégia de testes de regressão e a seleção de casos de teste. Use quando o dev-qa precisa planejar a regressão de uma entrega."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: planejar-regressao

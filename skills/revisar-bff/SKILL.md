@@ -2,7 +2,6 @@
 name: revisar-bff
 description: "Revisa código BFF quanto a padrões de integração e tratamento de erros upstream. Use quando o dev-bff vai autorrevisar o código antes do PR."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: revisar-bff

@@ -2,7 +2,6 @@
 name: organizar-estado-mobile
 description: "Decide e implementa a estratégia de estado mobile, escalando de local para Zustand e TanStack Query. Use quando o dev-mobile precisa definir onde guardar estado."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: organizar-estado-mobile

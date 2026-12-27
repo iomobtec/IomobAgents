@@ -2,7 +2,6 @@
 name: organizar-estado
 description: "Define a estratégia de gerenciamento de estado React entre Context API, Zustand ou Redux. Use quando o dev-frontend precisa decidir onde e como guardar estado."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: organizar-estado

@@ -2,7 +2,6 @@
 name: avaliar-dependencias
 description: "Analisa viabilidade, risco, manutenção e licenciamento de uma dependência externa antes de adotá-la. Use quando o arquiteto avalia incluir uma nova biblioteca ou serviço de terceiro."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: avaliar-dependencias

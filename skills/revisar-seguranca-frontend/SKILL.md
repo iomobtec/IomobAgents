@@ -2,7 +2,6 @@
 name: revisar-seguranca-frontend
 description: "Checklist shift-left de segurança para React — XSS, tokens em storage, CSRF e atributo rel noopener — como parte do DoD do dev. Use quando o dev-frontend ou o dev-security valida segurança antes do merge."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: revisar-seguranca-frontend

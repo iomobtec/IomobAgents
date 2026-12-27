@@ -2,7 +2,6 @@
 name: criar-hook
 description: "Extrai lógica React em custom hooks para reúso. Use quando o dev-frontend precisa isolar lógica de estado ou efeito reaproveitável."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-hook

@@ -2,7 +2,6 @@
 name: escrever-gherkin
 description: "Escreve cenários BDD em sintaxe Gherkin para testes de aceitação. Use quando o dev-qa vai formalizar critérios de aceite executáveis."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: escrever-gherkin

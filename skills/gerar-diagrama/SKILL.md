@@ -2,7 +2,6 @@
 name: gerar-diagrama
 description: "Produz diagramas de arquitetura, sequência e fluxo para documentação técnica. Use quando o arquiteto precisa comunicar visualmente uma solução ou fluxo."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: gerar-diagrama

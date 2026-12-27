@@ -2,7 +2,6 @@
 name: criar-pipeline-frontend
 description: "Cria workflows de CI/CD de staging e produção para frontend React com Vite ou CRA. Use quando o dev-devops ou o dev-frontend vai configurar a esteira de um frontend."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-pipeline-frontend

@@ -2,7 +2,6 @@
 name: implementar-saga
 description: "Projeta a orquestração de transações distribuídas e a lógica de compensação. Use quando uma operação cruza múltiplos serviços e precisa de consistência eventual com rollback."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: implementar-saga

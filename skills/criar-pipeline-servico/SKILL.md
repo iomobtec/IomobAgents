@@ -2,7 +2,6 @@
 name: criar-pipeline-servico
 description: "Cria workflows de CI/CD de staging e produção para serviços Node.js. Use quando o dev-devops ou um dev de backend vai configurar a esteira de um serviço."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-pipeline-servico

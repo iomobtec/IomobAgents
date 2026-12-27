@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "IomobAgents",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Sistema de agentes de IA especializados para desenvolvimento de software com TDD, arquitetura, segurança e qualidade",
   "owner": {
     "name": "Pedro Andriow",

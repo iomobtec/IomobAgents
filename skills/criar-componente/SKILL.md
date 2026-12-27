@@ -2,7 +2,6 @@
 name: criar-componente
 description: "Cria componentes React reutilizáveis com props, tipagem e stories. Use quando o dev-frontend vai adicionar um componente à UI."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-componente

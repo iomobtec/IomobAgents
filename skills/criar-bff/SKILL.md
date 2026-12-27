@@ -2,7 +2,6 @@
 name: criar-bff
 description: "Inicializa um BFF em NestJS com clients HTTP, validação, logging, guard de autenticação e testes para consumir APIs upstream. Use quando o arquiteto define um novo BFF para servir um frontend ou canal."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: criar-bff

@@ -2,7 +2,6 @@
 name: auditar-seguranca
 description: "Revisão completa de PR contra o OWASP Top 10 e o guardrail appsec, classificando achados em CRITICAL, HIGH, MEDIUM e LOW. Use quando o dev-security ou o tech-lead vai auditar a segurança de um PR."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: auditar-seguranca

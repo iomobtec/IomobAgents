@@ -2,7 +2,6 @@
 name: gerar-teste-componente
 description: "Escreve testes de componente com React Testing Library. Use quando o dev-frontend precisa cobrir um componente com testes."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: gerar-teste-componente

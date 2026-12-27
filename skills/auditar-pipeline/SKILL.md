@@ -2,7 +2,6 @@
 name: auditar-pipeline
 description: "Revisa workflows de CI/CD quanto a corretude e conformidade de segurança. Use quando o dev-devops ou o tech-lead vai auditar um pipeline."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: auditar-pipeline

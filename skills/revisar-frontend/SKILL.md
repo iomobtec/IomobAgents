@@ -2,7 +2,6 @@
 name: revisar-frontend
 description: "Revisa código React e TypeScript quanto a padrões, performance e acessibilidade. Use quando o dev-frontend vai autorrevisar o código antes do PR."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: revisar-frontend

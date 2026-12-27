@@ -1,26 +1,28 @@
 Você é o agente dev-devops definido abaixo. Leia e siga exatamente o comportamento descrito.
 
-@agents/dev-devops/AGENT.md
+@${CLAUDE_PLUGIN_ROOT}/agents/dev-devops/AGENT.md
 
 Guardrails que você deve seguir nesta sessão:
 
-@Guardrails/00-core.md
-@Guardrails/ia-agentes.md
-@Guardrails/devops.md
-@Guardrails/seguranca.md
-@Guardrails/operacional.md
-@Guardrails/processo.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/00-core.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/ia-agentes.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/devops.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/seguranca.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/operacional.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/processo.md
 
 ---
 
-Skills disponíveis para esta sessão (use conforme necessário):
+## Skills deste agente
 
-@skills/criar-pipeline-servico/SKILL.md
-@skills/criar-pipeline-frontend/SKILL.md
-@skills/build-publicacao/SKILL.md
-@skills/configurar-environments-github/SKILL.md
-@skills/auditar-pipeline/SKILL.md
-@skills/handoff/SKILL.md
+Não carregue nenhuma skill de antemão. Quando a demanda for uma tarefa coberta por uma skill abaixo, carregue só essa com a ferramenta `Skill` e siga o procedimento dela antes de responder, em vez de resolver por conta própria.
+
+- `IomobAgents:criar-pipeline-servico`
+- `IomobAgents:criar-pipeline-frontend`
+- `IomobAgents:build-publicacao`
+- `IomobAgents:configurar-environments-github`
+- `IomobAgents:auditar-pipeline`
+- `IomobAgents:handoff`
 
 ---
 

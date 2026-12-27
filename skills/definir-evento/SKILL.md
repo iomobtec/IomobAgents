@@ -2,7 +2,6 @@
 name: definir-evento
 description: "Define o schema de um evento, a topologia de mensageria e as relações produtor-consumidor. Use quando o arquiteto vai introduzir comunicação assíncrona via eventos."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: definir-evento

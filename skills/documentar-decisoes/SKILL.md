@@ -2,7 +2,6 @@
 name: documentar-decisoes
 description: "Cria ADRs em docs/decisions com contexto, alternativas e consequências, nunca deletando e apenas supersedendo decisões anteriores. Use quando uma decisão arquitetural relevante precisa ser registrada."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: documentar-decisoes

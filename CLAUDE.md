@@ -15,9 +15,9 @@ Sistema de agentes de IA especializados para desenvolvimento de software. Este r
 
 | Pasta | Conteúdo | Carregado como |
 |---|---|---|
-| `agents/` | `AGENT.md` por agente: escopo, guardrails, skills, outputs esperados | `@agents/<nome>/AGENT.md` nos commands |
-| `skills/` | `SKILL.md` por skill: processo passo a passo, anti-padrões, checklist | `@skills/<nome>/SKILL.md` nos commands |
-| `Guardrails/` | Regras idempotentes com seções numeradas para citação (`backend.md §2`) | `@Guardrails/<nome>.md` nos commands |
+| `agents/` | `AGENT.md` por agente: escopo, guardrails, skills, outputs esperados | `@${CLAUDE_PLUGIN_ROOT}/agents/<nome>/AGENT.md` nos commands |
+| `skills/` | `SKILL.md` por skill: processo passo a passo, anti-padrões, checklist | Lista de nomes nos commands; o texto entra sob demanda, pela ferramenta `Skill` |
+| `Guardrails/` | Regras idempotentes com seções numeradas para citação (`backend.md §2`) | `@${CLAUDE_PLUGIN_ROOT}/Guardrails/<nome>.md` nos commands |
 | `References/` | Checklists leves para consulta rápida durante execução | `**Referências rápidas:**` no cabeçalho da skill |
 | `Guidelines/` | Guias de referência detalhados — **não** carregados automaticamente em contexto | Leitura manual ou via skill |
 | `commands/` | Slash commands Claude Code — um por agente | `/IomobAgents:<nome>` no Claude Code |
@@ -26,9 +26,9 @@ Sistema de agentes de IA especializados para desenvolvimento de software. Este r
 
 ## Adicionar uma nova skill
 
-1. Criar `skills/<nome-da-skill>/SKILL.md` seguindo a estrutura padrão (ver abaixo) — **incluir o frontmatter YAML obrigatório** (`name`, `description`, `author`, `disable-model-invocation`)
+1. Criar `skills/<nome-da-skill>/SKILL.md` seguindo a estrutura padrão (ver abaixo) — **incluir o frontmatter YAML obrigatório** (`name`, `description`, `author`)
 2. Adicionar à tabela do `agents/<agente>/AGENT.md` correspondente
-3. Adicionar `@skills/<nome>/SKILL.md` no `commands/<agente>.md`
+3. Adicionar `- `IomobAgents:<nome>`` à lista de skills do `commands/<agente>.md` (nunca com `@`, que carregaria o texto inteiro)
 4. Adicionar linha na categoria correta em `skills/README.md`
 5. Atualizar a linha do agente em `## Resumo por agente` em `skills/README.md`
 6. Atualizar contagem de skills na tabela `## Agentes disponíveis` do `README.md` raiz e em `## Estado atual` deste arquivo
@@ -38,7 +38,7 @@ Sistema de agentes de IA especializados para desenvolvimento de software. Este r
 1. Criar `Guardrails/<nome>.md` com seções numeradas (`## §1 — Título`)
 2. Atualizar a matriz em `Guardrails/README.md §3`
 3. Adicionar ao `agents/<agente>/AGENT.md` dos agentes afetados
-4. Adicionar `@Guardrails/<nome>.md` nos `commands/` correspondentes
+4. Adicionar `@${CLAUDE_PLUGIN_ROOT}/Guardrails/<nome>.md` nos `commands/` correspondentes
 5. Atualizar contagem de guardrails em `## Estado atual` deste arquivo e árvore `## Estrutura do repositório` do `README.md` raiz
 
 ## Adicionar um novo agente
@@ -66,7 +66,6 @@ Sistema de agentes de IA especializados para desenvolvimento de software. Este r
 name: <nome-da-skill>                                  ← igual ao nome do diretório (a-z, 0-9, hífen)
 description: "<o que faz> Use quando <gatilho>."       ← 3ª pessoa, ≤1024 chars, sem < > (proibido tag XML)
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true                         ← skill só é acionada via command de agente, não automaticamente
 ---
 
 # Skill: <nome>
@@ -96,7 +95,7 @@ disable-model-invocation: true                         ← skill só é acionada
 - [ ] ...
 ```
 
-**Frontmatter obrigatório em toda skill:** bloco YAML no topo com `name` (= diretório), `description` (≤1024 chars, sem `<`/`>`), `author` e `disable-model-invocation: true`. Segue o padrão [Agent Skills](https://agentskills.io); a `description` é o único texto pré-carregado e governa a descoberta.
+**Frontmatter obrigatório em toda skill:** bloco YAML no topo com `name` (= diretório), `description` (≤1024 chars, sem `<`/`>`), `author`. Não usar `disable-model-invocation: true`, que impede o agente de carregar a skill sob demanda. Segue o padrão [Agent Skills](https://agentskills.io); a `description` é o único texto pré-carregado e governa a descoberta.
 
 **Seções obrigatórias em toda skill:** Quando usar · Processo · Racionalizações bloqueadas · Checklist de conclusão.
 
@@ -109,18 +108,20 @@ disable-model-invocation: true                         ← skill só é acionada
 ```markdown
 Você é o agente <nome> definido abaixo. Leia e siga exatamente o comportamento descrito.
 
-@agents/<nome>/AGENT.md
+@${CLAUDE_PLUGIN_ROOT}/agents/<nome>/AGENT.md
 
 Guardrails que você deve seguir nesta sessão:
 
-@Guardrails/00-core.md
-@Guardrails/<guardrail>.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/00-core.md
+@${CLAUDE_PLUGIN_ROOT}/Guardrails/<guardrail>.md
 
 ---
 
-Skills disponíveis para esta sessão (use conforme necessário):
+## Skills deste agente
 
-@skills/<skill>/SKILL.md
+Não carregue nenhuma skill de antemão. Quando a demanda for uma tarefa coberta por uma skill abaixo, carregue só essa com a ferramenta `Skill` e siga o procedimento dela antes de responder, em vez de resolver por conta própria.
+
+- `IomobAgents:<skill>`
 
 ---
 
@@ -132,8 +133,8 @@ Demanda do usuário: $ARGUMENTS
 ## Invariantes do sistema
 
 - **Skills são protocolos, não código**: `SKILL.md` é lido pelo agente como instrução de comportamento
-- **Toda skill tem frontmatter**: bloco YAML com `name`/`description`/`author` no topo (padrão Agent Skills). Por padrão usam `disable-model-invocation: true`, que mantém o roteamento pelo orquestrador — skills não disparam fora do `command` do agente
-- **Skills auto-invocáveis são a exceção**: apenas 6 skills de gatilho reativo/transversal omitem `disable-model-invocation` para o Claude poder acioná-las sozinho — `entrevistar-usuario`, `refinar-ideia`, `gerenciar-contexto`, `simplificar-codigo`, `implementar-incremental`, `questionar-decisao`. Toda nova skill deve nascer com `disable-model-invocation: true`, salvo justificativa explícita de gatilho reativo
+- **Toda skill tem frontmatter**: bloco YAML com `name`/`description`/`author` no topo (padrão Agent Skills)
+- **Skills carregam sob demanda**: os commands listam só os nomes, e o agente carrega uma skill por vez com a ferramenta `Skill`. Por isso nenhuma skill usa `disable-model-invocation`; o nome e a descrição ficam visíveis em toda sessão, e o Claude pode acioná-las também fora do command
 - **Guardrails são idempotentes**: cada regra tem seção numerada para citação exata em bloqueios (`backend.md §2`)
 - **References são consultadas, não carregadas**: o agente busca o arquivo quando precisa, não carrega no contexto principal
 - **`dev-mensageria` não tem skills próprias** — usa skills de `arquiteto` e `dev-backend`

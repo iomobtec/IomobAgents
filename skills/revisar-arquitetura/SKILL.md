@@ -2,7 +2,6 @@
 name: revisar-arquitetura
 description: "Avalia soluções arquiteturais contra os princípios e guardrails do projeto, apontando riscos e alternativas. Use quando o arquiteto precisa validar ou comparar uma decisão de arquitetura antes de comprometê-la."
 author: "Pedro Andriow (https://github.com/Andriow)"
-disable-model-invocation: true
 ---
 
 # Skill: revisar-arquitetura
